@@ -27,6 +27,7 @@ Wisp is devised of three main components.
 | WISP Bridge | Responsible for transmitting instructions; stays near your console or when added, repeaters near stage. |
 | WISP Node | Receives wireless data and controls five-channel LED outputs |
 | WISP Studio | Configuring and discovering devices, diagnosing, and managing WISP Nodes. |
+
 Example architecture:
 ```mermaid
 flowchart TD
