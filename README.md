@@ -19,19 +19,19 @@ Existing solutions to wirelessly control practical lights using DMX cost hundred
 
 ## **System Architecture**
  
-WISP is devised of three main components.
+Wisp is devised of three main components.
  
 
 | Component | Description |
 | --------- | ----------- |
 | WISP Bridge | Responsible for transmitting instructions; stays near your console or when added, repeaters near stage. |
-| Wisp Node | Receives wireless data and controls five-channel LED outputs |
-| Wisp Studio | Configuring and discovering devices, diagnosing, and managing WISP Nodes. |
-
+| WISP Node | Receives wireless data and controls five-channel LED outputs |
+| WISP Studio | Configuring and discovering devices, diagnosing, and managing WISP Nodes. |
+Example architecture:
 ```mermaid
 flowchart TD
-    A[Lighting Console] -->|Art-Net / Ethernet| B[WISP Bridge]
-    S[WISP Studio] <-->|Configuration and telemetry| B
+    A[Lighting Console] -->|Art-Net| B[WISP Bridge]
+    S[WISP Studio] <-->|Configuration| B
     B -->|ESP-NOW| C[WISP Node 01]
     B -->|ESP-NOW| D[WISP Node 02]
     B -->|ESP-NOW| E[WISP Node 03]
